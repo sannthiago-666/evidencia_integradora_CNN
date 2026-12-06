@@ -1,0 +1,12 @@
+{
+  "clases": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "altura": 150,
+  "anchura": 150,
+  "umbral_recomendado": 60.0
+}

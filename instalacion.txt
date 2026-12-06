@@ -1,0 +1,72 @@
+================================================================================
+GUÍA DE INSTALACIÓN Y LIBRERÍAS EXTERNAS
+Proyecto: Clasificador Inteligente de Residuos Sólidos (CNN)
+Asignatura: Sistemas Inteligentes | Evidencia Integradora: AE1.CD3.11
+================================================================================
+
+1. REQUISITOS PREVIOS
+--------------------------------------------------------------------------------
+- Sistema operativo: Windows 10 / 11 (compatible también con Linux / macOS)
+
+- Python recomendado: 3.11 (versión usada en el entorno virtual del proyecto)
+
+- Conexión a Internet (solo para instalar dependencias y descargar el dataset
+  de Kaggle la primera vez desde src/modulo_nube.ipynb)
+
+- Editor recomendado: Visual Studio Code con las extensiones "Python" y "Jupyter"
+
+
+2. CREACIÓN Y ACTIVACIÓN DEL ENTORNO VIRTUAL (PowerShell en Windows)
+--------------------------------------------------------------------------------
+Desde la raíz del proyecto (donde se encuentra `requerimientos.txt`):
+
+    python -m venv Entorno_Virtual
+    .\Entorno_Virtual\Scripts\activate
+    python -m pip install --upgrade pip
+
+  Nota 1: Si PowerShell bloquea el script de activación por políticas de ejecución,
+          ejecuta una sola vez en esa terminal:
+          Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+
+3. INSTALACIÓN DE DEPENDENCIAS BASE (`requerimientos.txt`)
+--------------------------------------------------------------------------------
+Con el entorno virtual activado, instala las dependencias base ubicadas en la
+raíz del proyecto:
+
+    pip install -r "requerimientos.txt"
+
+
+4. LIBRERÍAS ADICIONALES REQUERIDAS (proceso de guardado en requerimientos.txt)
+--------------------------------------------------------------------------------
+Al revisar `requerimientos.txt` y `Entorno_Virtual`, ya se tienen instalados
+TensorFlow 2.21, Keras 3.13, NumPy, SciPy, Pillow, OpenCV e IPyKernel.
+Sin embargo, faltan 2 librerías necesarias para el Módulo 1 (`src/modulo_nube.ipynb`) que
+son necesarias para descargar el dataset, el entrenamiento y las gráficas:
+
+  1) kagglehub  -> Descarga el dataset "garbage-classification" desde Kaggle API.
+  2) matplotlib -> Genera y guarda las gráficas de Accuracy, Loss y MSE.
+                   (En tu entorno solo está `matplotlib-inline`, no `matplotlib`).
+
+Ejecutamos el siguiente comando con el entorno virtual activado:
+
+    pip install kagglehub matplotlib
+
+Opcional (recomendado después de instalarlas). Para actualizar `requerimientos.txt`
+y que cualquier persona pueda instalar todo con un solo comando, se ejecutó:
+
+    pip freeze > requerimientos.txt
+
+
+
+5. Entrenar Modelo y probar Interfaz
+--------------------------------------------------------------------------------
+Ejecute todo el módulo de "modulo_nube.ipynb" cuidando que el kernel seleccionado
+sea el que fue activado.
+
+Con el entorno virtual activado ejecute bloque por bloque
+
+Al final, si desea comprobar por medio de interfaz la calidad del modelo, ejecute
+en la terminar con entorno virtual activado el comando:
+  
+    python src/modulo_interfaz.py

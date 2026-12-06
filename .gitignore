@@ -1,0 +1,56 @@
+# ==============================================================================
+# .gitignore — Permitir en GitHub únicamente el código y archivos de la rúbrica:
+#   - src/ (modulo_nube.ipynb, modulo_interfaz.py)
+#   - modelo/ (clases.json, metricas_entrenamiento.png; los pesos .keras/.h5 se generan al entrenar)
+#   - instalacion.txt
+#   - requerimientos.txt
+#   - .gitignore (y README.md si se agrega)
+# ==============================================================================
+
+# 1. Entornos virtuales de Python
+Entorno_Virtual/
+FundamentosIA/
+venv/
+.venv/
+env/
+
+# 2. Dataset local y pesos pesados del modelo (se generan al ejecutar el Módulo 1)
+datos/
+*.keras
+*.h5
+
+# 3. Versiones anteriores, borradores y documentación interna
+versiones/
+context/
+
+# 4. Otros entregables pesados (video, presentaciones y comprimidos .rar/.zip)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.rar
+*.zip
+*.7z
+*.pptx
+*.docx
+*.pdf
+
+# 5. Imágenes sueltas de prueba fuera de modelo/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+!modelo/metricas_entrenamiento.png
+
+# 6. Cachés de Python y Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# 7. Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
