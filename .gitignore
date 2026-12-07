@@ -4,6 +4,7 @@
 #   - modelo/ (clases.json, metricas_entrenamiento.png; los pesos .keras/.h5 se generan al entrenar)
 #   - instalacion.txt
 #   - requerimientos.txt
+#   - video.txt
 #   - .gitignore (y README.md si se agrega)
 # ==============================================================================
 
@@ -19,9 +20,10 @@ datos/
 *.keras
 *.h5
 
-# 3. Versiones anteriores, borradores y documentación interna
+# 3. Versiones anteriores, borradores, presentación y documentación interna
 versiones/
 context/
+presentacion/
 
 # 4. Otros entregables pesados (video, presentaciones y comprimidos .rar/.zip)
 *.mp4
